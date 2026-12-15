@@ -1,0 +1,10 @@
+{
+ "work_dir": "review_workspace",
+ "journal_style": "mdpi",
+ "language_pair": [
+  "en",
+  "zh"
+ ],
+ "evidence_dpi": 200,
+ "group_publications": null
+}
